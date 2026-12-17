@@ -1,0 +1,3281 @@
+{
+"active": "machine",
+"programs": [
+{
+"id": "machine",
+"title": "Machine-Based Split (Nov 2026)",
+"sub": "5 training days and 2 rest days. Abs on days 1, 3 and 5. Forearms on days 2 and 4.",
+"schedule": [
+"Full Back + 2 Biceps + Abs",
+"Chest + 2 Triceps + Forearms",
+"Legs + Calves + Abs",
+"Shoulders + Traps + Forearms",
+"Biceps + Triceps + Abs",
+"Rest",
+"Rest"
+],
+"days": [
+{
+"name": "Full Back + 2 Biceps + Abs",
+"ex": [
+{
+"n": "Machine Lat Pulldown",
+"u": "https://youtu.be/SALxEARiMkw",
+"s": "3",
+"r": "8–10",
+"note": "Lock your thighs under the pad and lift your chest slightly. Pull the bar to your upper chest, elbows dropping toward your ribs."
+},
+{
+"n": "Chest-Supported Machine Row",
+"u": "https://youtu.be/kBiaTHyKH0Y",
+"s": "3",
+"r": "8–10",
+"note": "Chest stays on the pad. Pull the handles toward your ribs, return your arms forward slowly."
+},
+{
+"n": "Cable Pullover",
+"u": "https://youtu.be/a2vmSFvvGJc",
+"s": "2",
+"r": "8–10",
+"note": "Last set: drop set. Lean forward slightly, soft bend in the elbows. Pull the bar in an arc to just above your thighs, keeping the same elbow bend throughout."
+},
+{
+"n": "Lower Back Machine",
+"u": "https://youtu.be/s8UlV6flEA4",
+"s": "2",
+"r": "8–10",
+"note": "Fix your hips in the seat and push the pad back with your back. Once your body is straight, return forward slowly."
+},
+{
+"n": "Machine Preacher Curl",
+"u": "https://youtu.be/R-8Sa0_qiws",
+"s": "2",
+"r": "8–10",
+"note": "Set the seat so your elbow lines up with the machine's pivot. Upper arm on the pad; lift the handle and return slowly."
+},
+{
+"n": "Rope Hammer Curl",
+"u": "https://youtu.be/BnFjdVxV8hw",
+"s": "2",
+"r": "8–10",
+"note": "Rope on the low pulley, thumbs up. Curl with elbows beside your body and keep your body still."
+},
+{
+"n": "Push-ups + Pullover (superset)",
+"u": "https://youtube.com/shorts/ghuiJ6F1-9k",
+"s": "4",
+"r": "10",
+"note": "Superset: push-ups, then pullover, back to back with no rest between them. Do it every other training day."
+},
+{
+"n": "Abs — Machine Crunch",
+"u": "https://youtu.be/CNHS2OoUi30",
+"s": "2",
+"r": "8–10",
+"note": "Exhale and bring your ribs toward your hips, curling slightly. Work from the abs, return slowly."
+},
+{
+"n": "Abs — Pallof Press (cable hold)",
+"u": "https://youtu.be/LA6Uc5yIV1c",
+"s": "2",
+"r": "8–10 / side",
+"note": "Stand side-on to the machine, cable in front of your chest. Press out and hold 2 seconds; chest and hips stay square while the cable pulls you sideways."
+}
+],
+"short": "Back"
+},
+{
+"name": "Chest + 2 Triceps + Forearms",
+"ex": [
+{
+"n": "Machine Flat Chest Press",
+"u": "https://youtu.be/EzjXwcOaX84",
+"s": "3",
+"r": "8–10",
+"note": "Set the seat so the handles are in front of mid-chest. Back on the pad; push forward and return slowly."
+},
+{
+"n": "Machine Incline Chest Press",
+"u": "https://youtu.be/ycJk61Olw1Q",
+"s": "3",
+"r": "8–10",
+"note": "Handles in front of your upper chest. Back fixed on the pad, push along the machine's path, shoulders relaxed."
+},
+{
+"n": "Machine Chest Fly",
+"u": "https://youtu.be/wsNAD1BpiaE",
+"s": "2",
+"r": "8–10",
+"note": "Last set: drop set. Soft bend in the elbows. Close your arms in front of your chest as if hugging someone; open slowly to a comfortable chest stretch."
+},
+{
+"n": "Rope Triceps Pushdown",
+"u": "https://youtu.be/vPeQu_L-1n0",
+"s": "2",
+"r": "8–10",
+"note": "Elbows pinned beside your ribs. Extend down and spread the rope ends slightly at the bottom."
+},
+{
+"n": "Overhead Cable Triceps Extension",
+"u": "https://youtu.be/wigqi1bgQLs",
+"s": "2",
+"r": "8–10",
+"note": "Back to the machine, one step forward. Elbows point forward; extend your arms overhead with your back still."
+},
+{
+"n": "Forearms — Cable Wrist Curl (palms up)",
+"u": "https://youtu.be/SocQpoy56pQ",
+"s": "2",
+"r": "8–10",
+"note": "Low pulley, forearms resting on your thighs, palms up. Lift from the wrist only, lower slowly."
+},
+{
+"n": "Forearms — Reverse Cable Wrist Curl (palms down)",
+"u": "https://youtu.be/jBwHPFy6uhs",
+"s": "2",
+"r": "8–10",
+"note": "Flip the grip, palms down. Keep forearms fixed and raise the back of your hand from the wrist. Use a weight you can control."
+}
+],
+"short": "Chest"
+},
+{
+"name": "Legs + Calves + Abs",
+"ex": [
+{
+"n": "Leg Press",
+"u": "https://youtu.be/cDGOn-yfKJA",
+"s": "3",
+"r": "8–10",
+"note": "Feet about shoulder-width, knees tracking in line with your toes. Go as deep as you can with hips fixed on the seat, then push through the whole foot."
+},
+{
+"n": "Seated Leg Curl (hamstrings)",
+"u": "https://youtu.be/_2Kd0d-JEUM",
+"s": "3",
+"r": "8–10",
+"note": "Last set: drop set. Set the seat so your knee lines up with the machine's pivot. Lock thighs under the pad and pull your heels down and back."
+},
+{
+"n": "Single-Leg Leg Extension (quads)",
+"u": "https://youtu.be/82IuSLk5zNc",
+"s": "3",
+"r": "8–10 / leg",
+"note": "Pad just above the ankle. Extend one leg, pause at the top, lower slowly. Finish your reps, then switch legs."
+},
+{
+"n": "Standing Calf Raise Machine",
+"u": "https://youtu.be/yYBAQGtpIyM",
+"s": "3",
+"r": "8–10",
+"note": "Balls of your feet on the edge of the platform. Raise your heels, hold a second at the top, lower slowly."
+},
+{
+"n": "Seated Calf Raise Machine",
+"u": "https://youtu.be/3ZRe_QpvRPg",
+"s": "2",
+"r": "8–10",
+"note": "Pad on your thighs just above the knees. Lower your heels until you feel the calf stretch, then raise without bouncing."
+},
+{
+"n": "Push-ups + Pullover (superset)",
+"u": "https://youtube.com/shorts/ghuiJ6F1-9k",
+"s": "4",
+"r": "10",
+"note": "Superset: push-ups, then pullover, back to back with no rest between them. Do it every other training day."
+},
+{
+"n": "Abs — Machine Crunch",
+"u": "https://youtu.be/CNHS2OoUi30",
+"s": "2",
+"r": "8–10",
+"note": "Exhale and bring your ribs toward your hips, curling slightly. Work from the abs, return slowly."
+},
+{
+"n": "Abs — Pallof Press (cable hold)",
+"u": "https://youtu.be/LA6Uc5yIV1c",
+"s": "2",
+"r": "8–10 / side",
+"note": "Stand side-on to the machine, cable in front of your chest. Press out and hold 2 seconds; chest and hips stay square while the cable pulls you sideways."
+}
+],
+"short": "Legs"
+},
+{
+"name": "Shoulders + Traps + Forearms",
+"ex": [
+{
+"n": "Machine Shoulder Press",
+"u": "https://youtu.be/Gkk-6q7Rq-s",
+"s": "3",
+"r": "8–10",
+"note": "Set the seat so the handles are about shoulder level. Back on the pad, press up, bring the handles back slowly."
+},
+{
+"n": "Machine Lateral Raise",
+"u": "https://youtu.be/zet_tot8CrE",
+"s": "3",
+"r": "8–10",
+"note": "Last set: drop set. Lift from your elbows out to the sides to about shoulder level. Neck relaxed, lower at your own pace."
+},
+{
+"n": "Rear Delt Machine (reverse fly)",
+"u": "https://youtu.be/Z84HkxGCBqQ",
+"s": "3",
+"r": "8–10",
+"note": "Sit with your chest on the pad. Open your arms to the sides with a soft elbow bend, then return slowly."
+},
+{
+"n": "Smith Machine Shrug (traps)",
+"u": "https://youtu.be/josSSGMU3g4",
+"s": "3",
+"r": "8–10",
+"note": "Hold the bar in front of your thighs, arms straight. Lift your shoulders toward your ears, hold a second, lower straight down."
+},
+{
+"n": "Forearms — Cable Wrist Curl (palms up)",
+"u": "https://youtu.be/SocQpoy56pQ",
+"s": "2",
+"r": "8–10",
+"note": "Low pulley, forearms resting on your thighs, palms up. Lift from the wrist only, lower slowly."
+},
+{
+"n": "Forearms — Reverse Cable Wrist Curl (palms down)",
+"u": "https://youtu.be/jBwHPFy6uhs",
+"s": "2",
+"r": "8–10",
+"note": "Flip the grip, palms down. Keep forearms fixed and raise the back of your hand from the wrist. Use a weight you can control."
+}
+],
+"short": "Shoulders"
+},
+{
+"name": "Biceps + Triceps + Abs",
+"ex": [
+{
+"n": "Single-Arm Cable Curl (pulley behind you)",
+"u": "https://youtu.be/fV9BpknCjGM",
+"s": "3",
+"r": "8–10 / arm",
+"note": "Single handle on the low pulley, back to the machine. Elbow slightly behind your body; curl with your shoulder still."
+},
+{
+"n": "Single-Arm Cable Triceps",
+"u": "https://youtu.be/FSD-tbnEX2k",
+"s": "3",
+"r": "8–10 / arm",
+"note": "Pulley high, elbow beside your ribs. Extend down, return slowly with your upper arm in place."
+},
+{
+"n": "Machine Preacher Curl",
+"u": "https://youtu.be/R-8Sa0_qiws",
+"s": "2",
+"r": "8–10",
+"note": "Last set: drop set. Upper arm fixed on the pad. Curl from the elbow, lower at your own pace, and keep the same form after you drop the weight."
+},
+{
+"n": "Overhead Cable Triceps Extension",
+"u": "https://youtu.be/wigqi1bgQLs",
+"s": "2",
+"r": "8–10",
+"note": "Back to the machine, one step forward. Extend overhead, then bend your elbows slowly until you feel the triceps stretch."
+},
+{
+"n": "Push-ups + Pullover (superset)",
+"u": "https://youtube.com/shorts/ghuiJ6F1-9k",
+"s": "4",
+"r": "10",
+"note": "Superset: push-ups, then pullover, back to back with no rest between them. Do it every other training day."
+},
+{
+"n": "Abs — Machine Crunch",
+"u": "https://youtu.be/CNHS2OoUi30",
+"s": "2",
+"r": "8–10",
+"note": "Exhale and bring your ribs toward your hips, curling slightly. Work from the abs, return slowly."
+},
+{
+"n": "Abs — Pallof Press (cable hold)",
+"u": "https://youtu.be/LA6Uc5yIV1c",
+"s": "2",
+"r": "8–10 / side",
+"note": "Stand side-on to the machine, cable in front of your chest. Press out and hold 2 seconds; chest and hips stay square while the cable pulls you sideways."
+}
+],
+"short": "Arms"
+},
+{
+"name": "Rest from weights (2 days)",
+"ex": [],
+"short": "Rest"
+}
+]
+},
+{
+"id": "split5day",
+"title": "5-Day / 2-Off Split (Oct 2026)",
+"sub": "Chest / Back / Rest+Walk / Legs / Shoulders+Traps / Biceps+Triceps / Rest",
+"schedule": [
+"Chest",
+"Back",
+"Rest + 1hr walk",
+"Legs",
+"Shoulders + Traps",
+"Biceps + Triceps",
+"Rest"
+],
+"days": [
+{
+"name": "Chest",
+"ex": [
+{
+"n": "Incline Dumbbell Press",
+"u": "https://www.youtube.com/watch?v=8bfJ3sfUTos",
+"s": "4",
+"r": "10",
+"note": "Dumbbells angled like a \"7\""
+},
+{
+"n": "Incline Barbell Press (wide grip)",
+"u": "https://www.youtube.com/watch?v=0a0uNd3YlMA",
+"s": "3",
+"r": "10-8",
+"note": "Start with medium weight"
+},
+{
+"n": "Incline Cable Flys",
+"u": "https://www.youtube.com/watch?v=ujr6MFZNq74",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Barbell Press (medium grip)",
+"u": "https://www.youtube.com/watch?v=mLvN3Pj-gIE",
+"s": "3",
+"r": "8-6",
+"note": "Medium weight, keep it steady across sets"
+},
+{
+"n": "Cable Fly (focus on mid-chest)",
+"u": "https://www.youtube.com/watch?v=TR4FdOs_7PY",
+"s": "3",
+"r": "12"
+}
+]
+},
+{
+"name": "Back",
+"ex": [
+{
+"n": "Pulldown (reverse grip)",
+"u": "https://www.youtube.com/results?search_query=Pulldown+reverse+grip",
+"s": "4",
+"r": "10-8",
+"note": "Original link was a YouTube search, not a specific video — search result shown instead"
+},
+{
+"n": "Deadlift",
+"u": "https://www.youtube.com/watch?v=op9kVnSso6Q",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Dumbbell Rows",
+"u": "https://www.youtube.com/watch?v=PgpQ4-jHiq4",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Reverse-Grip Bent-Over Row",
+"u": "https://www.youtube.com/watch?v=Ivy7DATeNQ0",
+"s": "3",
+"r": "10",
+"note": "Medium weight; control the movement and squeeze at the end"
+},
+{
+"n": "Close-Grip Seated Row",
+"u": "https://www.youtube.com/watch?v=v5Y1wxOkogQ",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Lower Back Extension",
+"u": "https://www.youtube.com/watch?v=ph3pddpKzzw",
+"s": "3",
+"r": "Failure",
+"note": "Reps until failure"
+},
+{
+"n": "Pullover + Push-ups (general exercise)",
+"u": "https://youtube.com/shorts/ghuiJ6F1-9k",
+"s": "4",
+"r": "12",
+"note": "Superset: pullover + push-ups, back to back. Alternate days — do this exercise one training day, skip it the next."
+}
+]
+},
+{
+"name": "Rest + 1hr walk",
+"ex": []
+},
+{
+"name": "Legs",
+"ex": [
+{
+"n": "Calf Press (foot position 7)",
+"u": "https://www.youtube.com/watch?v=IrxfRHGiGE0",
+"s": "4",
+"r": "12"
+},
+{
+"n": "Single-Leg Leg Extension",
+"u": "https://www.youtube.com/watch?v=3VIpG6rtFAc",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Hack Squat (vary foot position)",
+"u": "https://www.youtube.com/watch?v=0tn5K9NlCfo",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Leg Press (wide, foot position 7)",
+"u": "https://www.youtube.com/watch?v=Aq5uxXrXq7c&t=11s",
+"s": "3",
+"r": "15"
+},
+{
+"n": "Lying Leg Curls",
+"u": "https://www.youtube.com/watch?v=1Tq3QdYUuHs&t=6s",
+"s": "4",
+"r": "12"
+},
+{
+"n": "Seated Leg Curl",
+"u": "https://www.youtube.com/watch?v=fK0uZ3KRZRI",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Pullover + Push-ups (general exercise)",
+"u": "https://youtube.com/shorts/ghuiJ6F1-9k",
+"s": "4",
+"r": "12",
+"note": "Superset: pullover + push-ups, back to back. Alternate days — do this exercise one training day, skip it the next."
+},
+{
+"n": "Cardio before leg workout",
+"r": "20 min"
+}
+]
+},
+{
+"name": "Shoulders + Traps",
+"ex": [
+{
+"n": "Double Press",
+"u": "https://www.youtube.com/watch?v=qEwKCR5JCog",
+"s": "4",
+"r": "10-8"
+},
+{
+"n": "Shoulder Barbell Press",
+"u": "https://www.youtube.com/watch?v=4Mw8r3df65o",
+"s": "3",
+"r": "10",
+"note": "Start with medium weight"
+},
+{
+"n": "Cable Front Raises",
+"u": "https://www.youtube.com/watch?v=FX2-94buxek",
+"s": "3",
+"r": "12",
+"note": "Control the descent — don't add resistance beyond holding the cable"
+},
+{
+"n": "Incline Bent-Over Dumbbell Rear Delt",
+"u": "https://www.youtube.com/watch?v=DcDOUKzIyiI",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Seated Side Raises",
+"u": "https://www.youtube.com/watch?v=2DVTtCGoLqs",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Cable X Rear Delt",
+"u": "https://www.youtube.com/watch?v=JENKmsEZQO8",
+"s": "2",
+"r": "Failure",
+"note": "Medium weight, until failure"
+}
+]
+},
+{
+"name": "Biceps + Triceps",
+"ex": [
+{
+"n": "Biceps — Incline Dumbbell Hammer Curl",
+"u": "https://www.youtube.com/watch?v=0Il9o1DN9aE",
+"s": "4",
+"r": "10-8"
+},
+{
+"n": "Biceps — Seated Close-Grip Bar Curl",
+"u": "https://www.youtube.com/watch?v=8MB5FFgumD8",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Biceps — Rope Curls",
+"u": "https://www.youtube.com/watch?v=NfBrTXT1f7Q",
+"s": "3",
+"r": "10",
+"note": "Flare hands outward at the end of the movement"
+},
+{
+"n": "Biceps — Overhead Cable",
+"u": "https://www.youtube.com/watch?v=5_n3gVeGEqc",
+"s": "2",
+"r": "Failure",
+"note": "Until failure"
+},
+{
+"n": "Triceps — Skull Crusher",
+"u": "https://www.youtube.com/watch?v=d_KZxkY_0cM",
+"s": "4",
+"r": "10-8"
+},
+{
+"n": "Triceps — Cable Kickback",
+"u": "https://www.youtube.com/watch?v=FJOgGNbQQAQ",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Triceps — Single Reverse Pulldown",
+"u": "https://www.youtube.com/watch?v=ebtopenAnQ4",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Triceps — Overhead Cable",
+"u": "https://www.youtube.com/watch?v=ns-RGsbzqok",
+"s": "2",
+"r": "Failure",
+"note": "Until failure"
+},
+{
+"n": "Triceps — Pullover + Push-ups",
+"u": "https://youtube.com/shorts/ghuiJ6F1-9k",
+"s": "4",
+"r": "12",
+"note": "Superset: pullover + push-ups, back to back. Alternate days — do this exercise one training day, skip it the next."
+}
+]
+},
+{
+"name": "Rest",
+"ex": []
+}
+]
+},
+{
+"id": "finishhim",
+"title": "FINISH HIM",
+"sub": "Chest / Back / Legs+Calves / Shoulders+Traps / Biceps+Triceps+Forearms / Cardio+Core / Rest",
+"schedule": [
+"Chest",
+"Back",
+"Legs + Calves",
+"Shoulders + Traps",
+"Biceps + Triceps + Forearms",
+"Cardio + Core",
+"Rest"
+],
+"days": [
+{
+"name": "Chest",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://youtu.be/g4tj2lnUgpM",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 2",
+"u": "https://youtube.com/shorts/NOwERdTnU5o",
+"s": "3",
+"r": "15"
+},
+{
+"n": "Exercise 3",
+"u": "https://youtu.be/rR44yV2m9G8",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 4 (repeat of Ex 2)",
+"u": "https://youtube.com/shorts/NOwERdTnU5o",
+"s": "3",
+"r": "15",
+"note": "Repeat — same exercise as #2"
+},
+{
+"n": "Exercise 5",
+"u": "https://youtu.be/JyCG_5l3XLk",
+"note": "Three moves back to back, one round"
+},
+{
+"n": "Exercise 6",
+"u": "https://youtube.com/shorts/NOwERdTnU5o",
+"note": "Three moves back to back, one round"
+},
+{
+"n": "Exercise 7",
+"u": "https://youtu.be/dX_nSOOJIsE",
+"s": "3",
+"r": "10",
+"note": "Three moves back to back = one round; 3 rounds total"
+}
+]
+},
+{
+"name": "Back",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://youtu.be/IjoFCmLX7z0",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 2",
+"u": "https://youtu.be/gxOwRCbkcqw",
+"s": "3",
+"r": "12"
+},
+{
+"n": "Exercise 3",
+"u": "https://youtu.be/YCKPD4BSD2E",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 4 (repeat of Ex 2)",
+"u": "https://youtu.be/gxOwRCbkcqw",
+"s": "3",
+"r": "12",
+"note": "Repeat — same exercise as #2"
+},
+{
+"n": "Exercise 5",
+"u": "https://youtu.be/PUNxkzCjWNk",
+"note": "3 moves noted in original — only 2 links given"
+},
+{
+"n": "Exercise 6",
+"u": "https://youtu.be/sjJ0z4R3w0M",
+"s": "3",
+"r": "10",
+"note": "3 moves back to back = one round; 3 rounds total"
+}
+]
+},
+{
+"name": "Legs + Calves",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://youtu.be/4ZDm5EbiFI8",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 2",
+"u": "https://youtu.be/8uoaYwS6iFM",
+"s": "3",
+"r": "20"
+},
+{
+"n": "Exercise 3",
+"u": "https://youtu.be/SbSNUXPRkc8",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 4",
+"u": "https://youtu.be/4eDJa5MnAmY",
+"s": "3",
+"r": "20"
+},
+{
+"n": "Exercise 5",
+"u": "https://youtube.com/shorts/gUSSmX_NJ24",
+"s": "3",
+"r": "10",
+"note": "Three moves back to back = one round"
+}
+]
+},
+{
+"name": "Shoulders + Traps",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://youtu.be/WvLMauqrnK8",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 2",
+"u": "https://youtu.be/XPPfnSEATJA",
+"s": "3",
+"r": "15"
+},
+{
+"n": "Exercise 3",
+"u": "https://youtu.be/OLqZDUUD2b0",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 4 (repeat of Ex 2)",
+"u": "https://youtu.be/XPPfnSEATJA",
+"s": "3",
+"r": "15",
+"note": "Repeat — same exercise as #2"
+},
+{
+"n": "Exercise 5",
+"u": "https://www.instagram.com/p/BRBz2sWAkNA/",
+"s": "3",
+"r": "10",
+"note": "Three moves back to back = one round"
+},
+{
+"n": "Exercise 6",
+"u": "https://youtu.be/kJUypIT1Txo",
+"s": "6",
+"r": "10"
+}
+]
+},
+{
+"name": "Biceps + Triceps + Forearms",
+"ex": [
+{
+"n": "Biceps — Exercises 1-3",
+"u": "https://www.youtube.com/watch?v=WL8z8vK03Po",
+"s": "3",
+"r": "15 each",
+"note": "First 3 exercises from the video, back to back, 15 reps each = one round; 3 rounds total"
+},
+{
+"n": "Biceps — Exercise 4",
+"u": "https://www.youtube.com/watch?v=ZrpRBgswtHs",
+"s": "4",
+"r": "12"
+},
+{
+"n": "Triceps — Exercise 1",
+"u": "https://www.youtube.com/watch?v=-Vyt2QdsR7E",
+"note": "3 moves back to back, 15 reps each = one round"
+},
+{
+"n": "Triceps — Exercise 2",
+"u": "https://www.youtube.com/watch?v=6SS6K3lAwZ8",
+"note": "3 moves back to back, 15 reps each = one round"
+},
+{
+"n": "Triceps — Exercise 3",
+"u": "https://www.youtube.com/watch?v=ir5PsbniVSc",
+"s": "3",
+"r": "15 each",
+"note": "3 moves back to back, 15 reps each = one round; 3 rounds total"
+},
+{
+"n": "Triceps — Exercise 4",
+"u": "https://www.youtube.com/watch?v=J0DnG1_S92I",
+"s": "4",
+"r": "12"
+},
+{
+"n": "Forearms — Finger Curls",
+"u": "https://www.youtube.com/watch?v=mp61xNRZcrk",
+"s": "4",
+"r": "10",
+"note": "Exercises 1 & 2: last two rounds are drop sets (extra weight)"
+},
+{
+"n": "Forearms — Reverse Cable Curl",
+"u": "https://www.youtube.com/watch?v=HwB-DevuJjU",
+"s": "4",
+"r": "10",
+"note": "Last two rounds are drop sets (extra weight)"
+}
+]
+},
+{
+"name": "Cardio + Core",
+"ex": [
+{
+"n": "Stairmaster (post-workout)",
+"note": "20 min"
+},
+{
+"n": "Walk outside (before last meal)",
+"note": "25 min"
+},
+{
+"n": "Full Crunch Machine",
+"u": "https://www.youtube.com/watch?v=V7p_DmkYLZw",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Leg Raise Machine",
+"u": "https://www.youtube.com/watch?v=2Kw3-XsfgPM",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Side Crunches",
+"u": "https://www.youtube.com/watch?v=9GRHGnlfJhg",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Exercise 4",
+"u": "https://youtu.be/HSJp1UT136k",
+"s": "3",
+"r": "10"
+}
+]
+},
+{
+"name": "Rest",
+"ex": []
+}
+]
+},
+{
+"id": "current",
+"title": "Push / Pull / Off / Legs / Arms / Off",
+"sub": "Earlier program",
+"schedule": [
+"Push",
+"Pull",
+"Off",
+"Legs",
+"Arms",
+"Off",
+"Off"
+],
+"days": [
+{
+"name": "Push",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://www.instagram.com/p/BXdb5XJB8Y7/",
+"s": "4",
+"r": "10",
+"note": "Keep dumbbells angled like a \"7.\" Last set is a drop set: cut weight in half and keep going."
+},
+{
+"n": "Exercise 2",
+"u": "https://www.instagram.com/p/BAFhAiIl3Nm/",
+"s": "3",
+"r": "10",
+"note": "Start medium-to-heavy weight, perform as negatives."
+},
+{
+"n": "Exercise 3",
+"u": "https://www.instagram.com/reel/CqQ3Q9OgglB/",
+"s": "4",
+"r": "10+10",
+"note": "Superset: cable + press."
+},
+{
+"n": "Exercise 4",
+"u": "https://www.instagram.com/p/BIYJgK_g_G0/",
+"s": "4",
+"r": "10",
+"note": "Focus on form."
+},
+{
+"n": "Exercise 5",
+"u": "https://www.instagram.com/p/BGufiO8F3Lm/",
+"s": "3",
+"r": "15",
+"note": "Same technique as shown in the video."
+},
+{
+"n": "Exercise 6",
+"u": "https://www.instagram.com/p/BrDPVwpBHEy/",
+"s": "4",
+"r": "12",
+"note": "Focus on execution of the movement."
+},
+{
+"n": "Exercise 7",
+"u": "https://youtu.be/VHNVgoh377k",
+"s": "3",
+"r": "10",
+"note": "Body straight; optional weighted attachment."
+}
+]
+},
+{
+"name": "Pull",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://www.instagram.com/p/BGEyOhHF3BM/",
+"s": "—",
+"r": "6 (4 rounds)",
+"note": "Wide-grip pulldown/pull-up. 6 sets split across 4 rounds."
+},
+{
+"n": "Exercise 2",
+"u": "https://www.instagram.com/p/6QKwfcl3BS/",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 3",
+"u": "https://www.instagram.com/p/BITC-SigeqY/",
+"s": "3",
+"r": "12"
+},
+{
+"n": "Exercise 4",
+"u": "https://www.instagram.com/p/x4-Nx7l3Kd/",
+"s": "4",
+"r": "10",
+"note": "Last two sets as negatives."
+},
+{
+"n": "Exercise 5",
+"u": "https://www.instagram.com/p/xUdeDXl3Av/",
+"s": "3",
+"r": "10",
+"note": "Per movement."
+},
+{
+"n": "Exercise 6",
+"u": "https://youtu.be/3Hhmp2nhlt4",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 7",
+"u": "https://www.instagram.com/p/BEhGdV9l3K7/",
+"s": "3",
+"r": "15"
+}
+]
+},
+{
+"name": "Off",
+"ex": []
+},
+{
+"name": "Legs",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://www.instagram.com/p/B8re0B7BEhr/",
+"note": "No set/rep notes given."
+}
+]
+},
+{
+"name": "Arms",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://www.instagram.com/p/BGe085EF3Ph/",
+"note": "Technique explained in the video."
+},
+{
+"n": "Exercise 2",
+"u": "https://www.instagram.com/p/BY_ZZ77HvhY/",
+"s": "3",
+"r": "10",
+"note": "Per movement."
+},
+{
+"n": "Exercise 3",
+"u": "https://www.instagram.com/p/Bn6OJGHHE7q/",
+"s": "3",
+"r": "12",
+"note": "If not feeling it, switch to the standard version."
+},
+{
+"n": "Exercise 4",
+"u": "https://www.instagram.com/p/BHBLQv0gdrg/",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 5",
+"u": "https://www.instagram.com/reel/CrQ4zprgniy/",
+"s": "3",
+"r": "10",
+"note": "Per movement."
+},
+{
+"n": "Exercise 6",
+"u": "https://www.instagram.com/p/BJk3KP7AYjB/",
+"s": "3",
+"r": "10"
+}
+]
+},
+{
+"name": "Off",
+"ex": []
+},
+{
+"name": "Off",
+"ex": []
+},
+{
+"name": "Cardio",
+"ex": [
+{
+"n": "Walk",
+"r": "30 min, 6x/week"
+}
+],
+"x": 1
+}
+]
+},
+{
+"id": "classic",
+"title": "Classic 5-Day Split",
+"sub": "Chest+Tri / Back+Bie / Legs+Calves / Shoulders / Arms / Cardio only / Full Rest",
+"schedule": [
+"Chest + Triceps",
+"Back + Biceps",
+"Legs + Calves",
+"Shoulders",
+"Arms",
+"Cardio only",
+"Full Rest"
+],
+"days": [
+{
+"name": "Chest + Triceps",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://www.youtube.com/watch?v=mtB2AKfJ93g",
+"s": "4",
+"r": "15-15-12-10",
+"note": "Decrease reps, increase weight each round"
+},
+{
+"n": "Exercise 2",
+"u": "https://www.youtube.com/watch?v=fHv3_kU4cdg",
+"s": "4",
+"r": "15-15-12-10",
+"note": "Decrease reps, increase weight each round"
+},
+{
+"n": "Exercise 3",
+"u": "https://www.youtube.com/watch?v=GCzS44Y1V_s&t=34s",
+"s": "3",
+"r": "15",
+"note": "Focus on the descent every round; last round drop set (two weights)"
+},
+{
+"n": "Exercise 4",
+"u": "https://www.youtube.com/watch?v=G2nQvPgv_Gg&t=40s",
+"s": "4",
+"r": "12",
+"note": "Alternate wide/narrow grip, 10 reps each = one round"
+},
+{
+"n": "Exercise 5",
+"u": "https://www.youtube.com/watch?v=Z57CtFmRMxA&t=11s",
+"s": "3",
+"r": "15",
+"note": "Stop the low position at \"2,\" focus the movement at the top"
+},
+{
+"n": "Exercise 6",
+"u": "https://www.youtube.com/watch?v=vB5OHsJ3EME&t=19s",
+"s": "4",
+"r": "12",
+"note": "Focus on execution; last round drop set (two weights)"
+},
+{
+"n": "Exercise 7",
+"u": "https://www.youtube.com/watch?v=IsYLsO16y7g&t=34s",
+"s": "3",
+"r": "Failure",
+"note": "Reps until failure"
+}
+]
+},
+{
+"name": "Back + Biceps",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://www.youtube.com/watch?v=r4MzxtBKyNE",
+"s": "4",
+"r": "15-15-12-10",
+"note": "Decrease reps, increase weight each round"
+},
+{
+"n": "Exercise 2",
+"u": "https://www.youtube.com/watch?v=v_eJFvdAcUw",
+"s": "4",
+"r": "12",
+"note": "Superset with the exercise below"
+},
+{
+"n": "Exercise 3",
+"u": "https://www.youtube.com/watch?v=GZbfZ033f74&t=25s",
+"s": "4",
+"r": "12",
+"note": "Superset with the exercise above"
+},
+{
+"n": "Exercise 4",
+"u": "https://www.youtube.com/watch?v=PLYE3TrXO9o",
+"s": "3",
+"r": "10",
+"note": "10 right, 10 left, 10 both hands = one round"
+},
+{
+"n": "Exercise 5",
+"u": "https://www.youtube.com/watch?v=3gdGSSgDby8&t=46s",
+"s": "3",
+"r": "10",
+"note": "No added weight; focus on execution and body position"
+},
+{
+"n": "Exercise 6",
+"u": "https://www.youtube.com/watch?v=svFrkx-Rgzo",
+"s": "4",
+"r": "12",
+"note": "Focus on execution; last round drop set (two weights)"
+},
+{
+"n": "Exercise 7",
+"u": "https://www.youtube.com/watch?v=vngli9UR6Hw",
+"s": "3",
+"r": "Failure",
+"note": "Reps until failure"
+}
+]
+},
+{
+"name": "Legs + Calves",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://www.youtube.com/watch?v=K_jsGgztcGU&t=42s",
+"s": "6",
+"r": "10",
+"note": "Change foot angle weekly (toes at \"7,\" \"11,\" or \"8\" o'clock)"
+},
+{
+"n": "Exercise 2",
+"u": "https://www.youtube.com/watch?v=YyvSfVjQeL0&t=25s",
+"s": "4",
+"r": "15-15-12-10",
+"note": "Decrease reps, increase weight each round"
+},
+{
+"n": "Exercise 3",
+"u": "https://www.youtube.com/watch?v=SW_C1A-rejs&t=40s",
+"s": "7",
+"r": "10",
+"note": "FST-7 (see technique glossary above)"
+},
+{
+"n": "Exercise 4",
+"u": "https://www.youtube.com/watch?v=W1SD96lrudY&t=38s",
+"s": "4",
+"r": "10",
+"note": "Last two rounds: apply negative-reps technique"
+},
+{
+"n": "Exercise 5",
+"u": "https://www.youtube.com/watch?v=QMRI6V5I9QA",
+"s": "3",
+"r": "8",
+"note": "8 right, 8 left, 8 both = one round"
+},
+{
+"n": "Exercise 6",
+"u": "https://www.youtube.com/watch?v=D7KaRcUTQeE",
+"s": "2",
+"r": "Failure",
+"note": "Reps until failure"
+}
+]
+},
+{
+"name": "Shoulders + Traps",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://www.youtube.com/watch?v=cT5_GyOXIgE",
+"s": "4",
+"r": "15-15-12-10",
+"note": "Decrease reps, increase weight each round"
+},
+{
+"n": "Exercise 2",
+"u": "https://www.youtube.com/watch?v=b8cNbFvBTgE&t=31s",
+"s": "4",
+"r": "15-15-12-10",
+"note": "Decrease reps, increase weight each round"
+},
+{
+"n": "Exercise 3",
+"u": "https://www.youtube.com/watch?v=4Mw8r3df65o",
+"s": "4",
+"r": "10",
+"note": "Last two rounds: negative-reps technique"
+},
+{
+"n": "Exercise 4",
+"u": "https://www.youtube.com/watch?v=hFo-LIkCozU",
+"s": "3",
+"r": "12"
+},
+{
+"n": "Exercise 5",
+"u": "https://www.youtube.com/watch?v=FeJP4E4Z-PY&t=37s",
+"s": "3",
+"r": "10",
+"note": "Every round drop set (two weights)"
+},
+{
+"n": "Exercise 6",
+"u": "https://www.youtube.com/watch?v=73WpaOMnhSU&t=2s",
+"s": "3",
+"r": "10",
+"note": "Every round drop set (two weights)"
+}
+]
+},
+{
+"name": "Arms (superset)",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://www.youtube.com/watch?v=hdLsY40fO6U&t=34s",
+"s": "4",
+"r": "10",
+"note": "Superset with the exercise below"
+},
+{
+"n": "Exercise 2",
+"u": "https://www.youtube.com/watch?v=6MwtkyNC2ZY",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 3",
+"u": "https://www.youtube.com/watch?v=soxrZlIl35U",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Exercise 4",
+"u": "https://www.youtube.com/watch?v=eKHPMw2HXBs&t=152s",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Exercise 5",
+"u": "https://www.youtube.com/watch?v=AsAVbj7puKo",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Exercise 6",
+"u": "https://www.youtube.com/watch?v=jJ5Q9fL-xdk",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Exercise 7",
+"u": "https://www.youtube.com/watch?v=zC3nLlEvin4",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Exercise 8",
+"u": "https://www.youtube.com/watch?v=d_KZxkY_0cM",
+"s": "3",
+"r": "10"
+}
+]
+},
+{
+"name": "Cardio Only",
+"ex": []
+},
+{
+"name": "Full Rest",
+"ex": []
+}
+],
+"notes": [
+"Super Set: two exercises back to back, no rest between, round by round.",
+"Tri Set: three exercises back to back, no rest between.",
+"Drop Set: one round using multiple weights. Start heavy for the target reps, reduce the weight, keep going.",
+"Negative Reps: resist the weight on the lowering phase and focus on the muscle.",
+"FST-7: 7 rounds of one exercise, increasing weight each round, fixed short rest.",
+"T-15: special technique, to be introduced in an upcoming online course.",
+"Giant Set: four exercises back to back, no rest between rounds."
+]
+},
+{
+"id": "sixday-a",
+"title": "6-Day Split — Version A",
+"sub": "Chest+Tri / Back+Bie / Legs+Calves / Shoulders+Shrugs / Arms+Forearms / Cardio+Core / Rest",
+"schedule": [
+"Chest + Triceps",
+"Back + Biceps",
+"Legs + Calves",
+"Shoulders + Shrugs",
+"Arms + Forearms",
+"Cardio + Core",
+"Rest"
+],
+"days": [
+{
+"name": "Chest + Triceps",
+"ex": [
+{
+"n": "High",
+"u": "https://www.youtube.com/watch?v=8bfJ3sfUTos",
+"s": "4",
+"r": "10",
+"note": "Last two rounds superset with #2; alternate 1 slow rep + 4 fast reps"
+},
+{
+"n": "Open High",
+"u": "https://www.youtube.com/watch?v=mUxbyHz9_u0",
+"s": "4",
+"r": "10",
+"note": "1 slow rep + 4 fast reps, repeated"
+},
+{
+"n": "Low",
+"u": "https://www.youtube.com/watch?v=Vc63DPUoA40&t=9s",
+"s": "4",
+"r": "10",
+"note": "Last two rounds superset with exercise #4"
+},
+{
+"n": "Open Low",
+"u": "https://www.youtube.com/watch?v=QwuUZ5wgQOk",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Dip",
+"u": "https://www.youtube.com/watch?v=4la6BkUBLgo",
+"s": "3",
+"r": "Failure",
+"note": "Free bar or dip machine, until failure"
+},
+{
+"n": "IZO",
+"u": "https://www.youtube.com/watch?v=fb0wrDFebl4",
+"s": "2",
+"r": "Failure",
+"note": "Isometric hold, until failure"
+},
+{
+"n": "Skull crusher",
+"u": "https://www.youtube.com/watch?v=d_KZxkY_0cM&t=10s",
+"s": "4",
+"r": "10",
+"note": "1 slow rep + 4 fast reps, repeated"
+},
+{
+"n": "Rope",
+"u": "https://www.youtube.com/watch?v=mRozZKkGIfg",
+"s": "4",
+"r": "12",
+"note": "Last two rounds drop set (two weights)"
+},
+{
+"n": "Bar",
+"u": "https://www.youtube.com/watch?v=DlVWdKLlarA",
+"s": "4",
+"r": "10",
+"note": "Reverse-grip bar curl"
+}
+]
+},
+{
+"name": "Back + Biceps",
+"ex": [
+{
+"n": "Pull",
+"u": "https://www.instagram.com/p/Bw4Cew4hTdp/",
+"s": "4",
+"r": "15-15-12-10",
+"note": "Wide-grip pulldown behind head, arched back"
+},
+{
+"n": "Reverse pull",
+"u": "https://www.instagram.com/p/BOCZUzHApvX/",
+"s": "4",
+"r": "15-15-12-10",
+"note": "Reverse grip, shoulder level, arched back"
+},
+{
+"n": "Saw",
+"u": "https://www.instagram.com/p/-cVau9F3Gw/",
+"s": "3",
+"r": "10",
+"note": "Single-arm dumbbell row"
+},
+{
+"n": "Reverse bar",
+"u": "https://www.instagram.com/p/Bu6dM7SABCq/",
+"s": "4",
+"r": "10",
+"note": "Focus on execution (alt. video: https://www.instagram.com/p/BFOpnoCl3Ds/ — deadlift variant)"
+},
+{
+"n": "Narrow pull",
+"u": "https://www.instagram.com/p/BYEPE_NHNd8/",
+"s": "3",
+"r": "10",
+"note": "Narrow-grip pulldown; last two rounds drop set (two weights)"
+},
+{
+"n": "Hammer",
+"u": "https://www.instagram.com/p/BGe085EF3Ph/",
+"s": "4",
+"r": "10",
+"note": "Dumbbell hammer curl, both arms"
+},
+{
+"n": "Bar Bie",
+"u": "https://www.instagram.com/p/x4-Nx7l3Kd/",
+"s": "4",
+"r": "10",
+"note": "Barbell curl on preacher bench, shoulder level, slow controlled descent"
+}
+]
+},
+{
+"name": "Legs + Calves",
+"ex": [
+{
+"n": "Standing calves",
+"u": "https://www.youtube.com/watch?v=Gti0nc0E2jI",
+"s": "4",
+"r": "10",
+"note": "Foot position at \"11\""
+},
+{
+"n": "Seated calves",
+"u": "https://www.youtube.com/watch?v=MK_wzfwGtDc",
+"s": "4",
+"r": "10",
+"note": "Foot position at \"7\"; last two rounds drop set"
+},
+{
+"n": "Lunges",
+"u": "https://www.instagram.com/p/wPPeLJl3OG/",
+"s": "3",
+"r": "12",
+"note": "Add weight each round"
+},
+{
+"n": "Squat",
+"u": "https://www.instagram.com/p/wrSVwCF3Kc/",
+"s": "4",
+"r": "15-15-12-10",
+"note": "Free bar or Smith machine; last round drop set (two weights)"
+},
+{
+"n": "Hamstring",
+"u": "https://www.youtube.com/watch?v=QMRI6V5I9QA",
+"s": "4",
+"r": "10",
+"note": "Focus on the descent, feet together"
+},
+{
+"n": "Leg Press",
+"u": "https://www.youtube.com/watch?v=Aq5uxXrXq7c&t=6s",
+"s": "4",
+"r": "10",
+"note": "Wide stance; last two rounds drop set (3 weights)"
+},
+{
+"n": "Quads",
+"u": "https://www.youtube.com/watch?v=YyvSfVjQeL0&t=6s",
+"s": "3",
+"r": "12"
+}
+]
+},
+{
+"name": "Shoulders + Shrugs",
+"ex": [
+{
+"n": "Butterfly back",
+"u": "https://www.instagram.com/p/BY80n1YnufZ/",
+"s": "4",
+"r": "10",
+"note": "Rear delt fly"
+},
+{
+"n": "Front raise",
+"u": "https://www.instagram.com/p/BBk6SBal3I8/",
+"s": "4",
+"r": "10",
+"note": "4 full-range pump reps + slow descent, alternate; ~10-12 total reps"
+},
+{
+"n": "Side raise",
+"u": "https://www.instagram.com/p/_HK4Fal3Bt/",
+"s": "4",
+"r": "12 (6/side)",
+"note": "Seated, focus front-raise technique"
+},
+{
+"n": "Front Bar",
+"u": "https://www.instagram.com/p/7YIvr_l3F2/",
+"s": "3",
+"r": "10",
+"note": "Watch grip and execution carefully"
+},
+{
+"n": "Cable",
+"u": "https://www.instagram.com/p/BG-kiZTF3Nt/",
+"s": "3",
+"r": "10",
+"note": "Seated is better than standing; keep back still"
+},
+{
+"n": "Shrug",
+"u": "https://www.youtube.com/watch?v=cJRVVxmytaM&t=32s",
+"s": "4",
+"r": "10"
+}
+]
+},
+{
+"name": "Arms + Forearms",
+"ex": [
+{
+"n": "Standing Biceps Cable Curl",
+"u": "https://www.youtube.com/watch?v=UsaY33N4KEw",
+"s": "4",
+"r": "10",
+"note": "Last round drop set (two weights)"
+},
+{
+"n": "Dumbbell curl",
+"u": "https://www.instagram.com/p/xUYKX_l3Dr/",
+"s": "3",
+"r": "5 single + 5 both"
+},
+{
+"n": "Isolation Curl",
+"u": "https://www.youtube.com/watch?v=px10m5PXyNo",
+"s": "4",
+"r": "10",
+"note": "Every round drop set"
+},
+{
+"n": "Triceps Pushdown",
+"u": "https://www.youtube.com/watch?v=DlVWdKLlarA",
+"s": "4",
+"r": "10",
+"note": "Last round drop set (two weights)"
+},
+{
+"n": "Cable tri",
+"u": "https://www.instagram.com/p/BM3JW-ygBgQ/",
+"s": "3",
+"r": "10",
+"note": "Weight isn't the point — resist on the descent"
+},
+{
+"n": "Cable Push",
+"u": "https://www.instagram.com/p/5ftT2oF3Gh/",
+"s": "4",
+"r": "15-12-9-6",
+"note": "Last two rounds drop set, each exercise"
+},
+{
+"n": "Pushups",
+"r": "Failure",
+"note": "Bodyweight, until failure"
+}
+]
+},
+{
+"name": "Core (Reference)",
+"ex": [
+{
+"n": "Full crunch machine",
+"u": "https://www.youtube.com/watch?v=V7p_DmkYLZw",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Leg Raise Machine",
+"u": "https://www.youtube.com/watch?v=2Kw3-XsfgPM",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Side Crunches",
+"u": "https://www.youtube.com/watch?v=rkYulzvBHJk",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Bent Knee crunch",
+"u": "https://www.youtube.com/watch?v=HSJp1UT136k",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Plank",
+"u": "https://youtu.be/oyVQQxOHP8s",
+"s": "3",
+"r": "—"
+}
+],
+"x": 1
+},
+{
+"name": "Rest",
+"ex": []
+},
+{
+"name": "Cardio",
+"ex": [
+{
+"n": "Stairmaster",
+"u": "https://www.instagram.com/reel/Cop_0dqAuFs/",
+"r": "30 min",
+"note": "Incline NA, Speed 3"
+},
+{
+"n": "Afternoon Stairmaster + core (Sun/Tue/Thu/Fri)",
+"r": "15 min",
+"note": "Incline NA, Speed 3"
+}
+],
+"x": 1
+}
+]
+},
+{
+"id": "pp-run",
+"title": "Push / Pull + Outdoor Run",
+"sub": "Push+Stairmaster / Outdoor Run / Pull+Stairmaster / Outdoor Run / Arms+Legs / Full Body Circuit / Rest",
+"schedule": [
+"Push + Stairmaster",
+"Outdoor Run",
+"Pull + Stairmaster",
+"Outdoor Run",
+"Arms + Legs",
+"Full Body Circuit",
+"Rest"
+],
+"days": [
+{
+"name": "Push",
+"ex": [
+{
+"n": "Chest barbell smith",
+"u": "https://www.youtube.com/watch?v=W5fbQYrA2l8",
+"s": "5",
+"r": "10",
+"note": "2x12 warm-up + 3x10 main heavy sets"
+},
+{
+"n": "Seated machine press",
+"u": "https://www.youtube.com/watch?v=sXV9ZvbBHrY",
+"s": "4",
+"r": "10",
+"note": "Start heavy"
+},
+{
+"n": "Chest fly",
+"u": "https://www.youtube.com/watch?v=GdBoElZLIAs",
+"s": "3",
+"r": "15",
+"note": "Full range of motion"
+},
+{
+"n": "Shoulder press",
+"u": "https://www.youtube.com/watch?v=ts6GnEE-QU4",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Dumbbell Lateral Raise",
+"u": "https://www.youtube.com/watch?v=KmBqjrI5KWs",
+"s": "3",
+"r": "12"
+},
+{
+"n": "Triceps pull down machine",
+"u": "https://www.youtube.com/watch?v=jQczii6WfEk",
+"s": "3",
+"r": "12",
+"note": "Full range of motion"
+},
+{
+"n": "Triceps one arm",
+"u": "https://www.youtube.com/watch?v=J9IcKib8JWw",
+"s": "2",
+"r": "15"
+},
+{
+"n": "Stairmaster",
+"r": "10 min"
+}
+]
+},
+{
+"name": "Pull",
+"ex": [
+{
+"n": "Reverse medium grip pulldown",
+"u": "https://www.youtube.com/watch?v=u30BWEypHew",
+"s": "5",
+"r": "10",
+"note": "2x12 warm-up + 3x10 main heavy sets"
+},
+{
+"n": "Close seated row",
+"u": "https://www.youtube.com/watch?v=G12qQ492RPA",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Hyperback extension",
+"u": "https://youtu.be/Jw6xzEzeN4Y",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Reverse machine flyes",
+"u": "https://www.youtube.com/watch?v=HlbfkhnI0Es",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Rope face pull",
+"u": "https://youtu.be/Nzeg5FMMBqU",
+"s": "3",
+"r": "12"
+},
+{
+"n": "Barbell curl",
+"u": "https://youtu.be/B4W3A7uKeio",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Hammer curl",
+"u": "https://youtu.be/sFMQLIE7FTw",
+"s": "3",
+"r": "12"
+},
+{
+"n": "Stairmaster",
+"r": "10 min"
+}
+]
+},
+{
+"name": "Arms + Legs",
+"ex": [
+{
+"n": "Leg extension",
+"u": "https://www.youtube.com/watch?v=FQGoVp9s7S4",
+"s": "4",
+"r": "12",
+"note": "Resist the descent, heavy weight"
+},
+{
+"n": "Laying hamstring curl",
+"u": "https://www.youtube.com/watch?v=fOazcovdALk",
+"s": "4",
+"r": "12",
+"note": "Resist the descent, heavy weight"
+},
+{
+"n": "Squat with body weight",
+"u": "https://youtu.be/_PyKKeF8TjI",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Cable EZ Bar Curl Wide Grip",
+"u": "https://www.youtube.com/watch?v=yuozln3CC94",
+"s": "3",
+"r": "10"
+},
+{
+"n": "EZ Bar Tricep Pushdown",
+"u": "https://www.youtube.com/watch?v=K2fAsmY8yyc",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Rope Pushdown",
+"u": "https://www.youtube.com/watch?v=-xa-6cQaZKY",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Rope Twist Curl",
+"u": "https://www.youtube.com/watch?v=2CDKTFFp5fA",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Ez reverse biceps curl",
+"u": "https://www.youtube.com/watch?v=tzlUTcn9Oy0",
+"s": "3",
+"r": "15"
+},
+{
+"n": "Barbell Standing Wrist Curl",
+"u": "https://www.youtube.com/watch?v=lfQR7oVS8eo",
+"s": "3",
+"r": "15"
+},
+{
+"n": "Stairmaster",
+"r": "10 min"
+}
+]
+},
+{
+"name": "Full Body Circuit",
+"ex": [
+{
+"n": "Full Body",
+"u": "https://www.instagram.com/p/Bhdr_GxnLZs/",
+"s": "4",
+"r": "10"
+}
+]
+},
+{
+"name": "Outdoor Run",
+"ex": []
+},
+{
+"name": "Rest",
+"ex": []
+},
+{
+"name": "Cardio",
+"ex": [
+{
+"n": "Outdoor Run — heart rate 110+",
+"r": "30-45 min"
+}
+],
+"x": 1
+}
+]
+},
+{
+"id": "sixday-b",
+"title": "6-Day Split — Version B (Forearms Focus)",
+"sub": "Chest+Forearms / Back+Core / Legs+Calves / Shoulders+Shrugs / Arms+Forearms / Cardio+Core / Rest",
+"schedule": [
+"Chest + Forearms",
+"Back + Core",
+"Legs + Calves",
+"Shoulders + Shrugs",
+"Arms + Forearms",
+"Cardio + Core",
+"Rest"
+],
+"days": [
+{
+"name": "Chest + Forearms",
+"ex": [
+{
+"n": "Incline chest press",
+"u": "https://youtu.be/3PIrREc47sQ",
+"s": "4",
+"r": "10",
+"note": "If unavailable, use any high-position machine"
+},
+{
+"n": "Hammer chest press",
+"u": "https://youtu.be/lLVDmDW1IUc",
+"s": "4",
+"r": "10",
+"note": "If unavailable, use any mid-position machine"
+},
+{
+"n": "Chest fly",
+"u": "https://www.youtube.com/watch?v=SQafzxSj-hA",
+"s": "3",
+"r": "12",
+"note": "Arch your back, arms at body level"
+},
+{
+"n": "Decline chest press",
+"u": "https://www.youtube.com/shorts/ZKLu3u1itnw",
+"s": "3",
+"r": "12",
+"note": "Full range of motion"
+},
+{
+"n": "Standing decline",
+"u": "https://www.youtube.com/watch?v=nytRHqthM78",
+"s": "3",
+"r": "12",
+"note": "Focus on lower chest"
+},
+{
+"n": "Wrist Curl",
+"u": "https://www.youtube.com/watch?v=gplmbxLX3XU",
+"s": "3",
+"r": "15",
+"note": "Superset with the exercise below"
+},
+{
+"n": "Cable Forearm",
+"u": "https://www.youtube.com/watch?v=Q3LsX7tXYB4",
+"s": "3",
+"r": "15"
+}
+]
+},
+{
+"name": "Back + Core",
+"ex": [
+{
+"n": "Close grip pull down",
+"u": "https://youtu.be/o_FmaWEL5FM",
+"s": "4",
+"r": "12",
+"note": "Full range of motion, down to chest"
+},
+{
+"n": "Reverse medium grip",
+"u": "https://www.youtube.com/watch?v=u30BWEypHew",
+"s": "4",
+"r": "12",
+"note": "Open the joint, don't lock it"
+},
+{
+"n": "Seated Row Machine",
+"u": "https://www.youtube.com/watch?v=uPW4fhljfWM",
+"s": "3",
+"r": "15",
+"note": "Hold at the end of the movement, back stays still"
+},
+{
+"n": "Natural wide seated",
+"u": "https://www.youtube.com/watch?v=bTEpCdUxmsA",
+"s": "3",
+"r": "12"
+},
+{
+"n": "Dumbbell Pullover",
+"u": "https://www.youtube.com/watch?v=jQjWlIwG4sI",
+"s": "3",
+"r": "15"
+},
+{
+"n": "Core",
+"s": "4",
+"r": "15",
+"note": "Crunch + Leg raise"
+}
+]
+},
+{
+"name": "Legs + Calves",
+"ex": [
+{
+"n": "Leg extension",
+"u": "https://www.youtube.com/watch?v=FQGoVp9s7S4",
+"s": "4",
+"r": "12",
+"note": "Resist the descent, heavy weight"
+},
+{
+"n": "Laying hamstring curl",
+"u": "https://www.youtube.com/watch?v=fOazcovdALk",
+"s": "4",
+"r": "12",
+"note": "Resist the descent, heavy weight"
+},
+{
+"n": "Squat smith machine",
+"u": "https://www.youtube.com/watch?v=HRnpdv6W-yI",
+"s": "3",
+"r": "20",
+"note": "Moderate steady weight, full range"
+},
+{
+"n": "Leg Press",
+"u": "https://www.youtube.com/watch?v=yZmx_Ac3880",
+"s": "3",
+"r": "20",
+"note": "Moderate steady weight, full range"
+},
+{
+"n": "Lunges",
+"u": "https://www.youtube.com/watch?v=CwS1cQy4I4E",
+"s": "3",
+"r": "12",
+"note": "Start with weight from round one"
+},
+{
+"n": "Calves",
+"s": "3",
+"r": "8",
+"note": "Weighted; final set hold a 10-second stretch"
+}
+]
+},
+{
+"name": "Shoulders + Shrugs",
+"ex": [
+{
+"n": "Shoulder press",
+"u": "https://www.youtube.com/watch?v=ts6GnEE-QU4",
+"s": "4",
+"r": "12"
+},
+{
+"n": "Cable front raises",
+"u": "https://www.youtube.com/watch?v=JLi4nZI4C8k",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Lateral raise",
+"u": "https://www.youtube.com/watch?v=bRb79O1dat0",
+"s": "4",
+"r": "12"
+},
+{
+"n": "Reverse machine flyes",
+"u": "https://www.youtube.com/watch?v=HlbfkhnI0Es",
+"s": "3",
+"r": "15"
+},
+{
+"n": "Face pull down",
+"u": "https://www.youtube.com/watch?v=Nzeg5FMMBqU",
+"s": "3",
+"r": "15"
+},
+{
+"n": "Traps shrugs",
+"u": "https://www.youtube.com/watch?v=EngYzekM17A",
+"s": "5",
+"r": "10"
+}
+]
+},
+{
+"name": "Arms + Forearms",
+"ex": [
+{
+"n": "Ez cable curl",
+"u": "https://www.youtube.com/watch?v=-Wr0mYumulk",
+"s": "4",
+"r": "10",
+"note": "Superset with the exercise below"
+},
+{
+"n": "Triceps reverse pull down",
+"u": "https://www.youtube.com/watch?v=uJb_zHgVMZo",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Ez reverse cable curl",
+"u": "https://www.youtube.com/watch?v=RXNHxty14xE",
+"s": "4",
+"r": "10",
+"note": "Superset with the exercise below"
+},
+{
+"n": "Triceps pull down",
+"u": "https://www.youtube.com/watch?v=jQczii6WfEk",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Rope Pushdown",
+"u": "https://www.youtube.com/watch?v=-xa-6cQaZKY",
+"s": "4",
+"r": "10",
+"note": "Superset with the exercise below"
+},
+{
+"n": "Rope Twist Curl",
+"u": "https://www.youtube.com/watch?v=2CDKTFFp5fA",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Wrist Curl",
+"u": "https://www.youtube.com/watch?v=gplmbxLX3XU",
+"s": "3",
+"r": "15",
+"note": "Superset with the exercise below"
+},
+{
+"n": "Cable Forearm",
+"u": "https://www.youtube.com/watch?v=Q3LsX7tXYB4",
+"s": "3",
+"r": "15"
+},
+{
+"n": "Core",
+"s": "4",
+"r": "15",
+"note": "Super crunch + Leg raise"
+}
+]
+},
+{
+"name": "Core (Reference)",
+"ex": [
+{
+"n": "Full crunch machine",
+"u": "https://www.youtube.com/watch?v=V7p_DmkYLZw",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Leg Raise Machine",
+"u": "https://www.youtube.com/watch?v=2Kw3-XsfgPM",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Side Crunches",
+"u": "https://www.youtube.com/watch?v=rkYulzvBHJk",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Bent Knee crunch",
+"u": "https://www.youtube.com/watch?v=HSJp1UT136k",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Plank",
+"u": "https://youtu.be/oyVQQxOHP8s",
+"s": "3",
+"r": "—"
+}
+],
+"x": 1
+},
+{
+"name": "Calves (Reference)",
+"ex": [
+{
+"n": "Standing calves",
+"u": "https://www.youtube.com/shorts/xZnYgbD2Ypw",
+"s": "6",
+"r": "10"
+},
+{
+"n": "Seated calves",
+"u": "https://youtu.be/JxM9Kg7q3j4",
+"s": "6",
+"r": "10"
+},
+{
+"n": "3 exercises",
+"u": "https://youtu.be/wVitvBI6mTU",
+"s": "3",
+"r": "8"
+}
+],
+"x": 1
+},
+{
+"name": "Rest",
+"ex": []
+}
+]
+},
+{
+"id": "ramadan1",
+"title": "Push / Pull — Ramadan 1",
+"sub": "Push / Pull / Legs (Lower) / Upper (mixed) — plus Core & Calves reference",
+"schedule": [
+"Push",
+"Pull",
+"Cardio + Core",
+"Lower part",
+"Upper part",
+"Cardio + Core",
+"Rest"
+],
+"days": [
+{
+"name": "Push",
+"ex": [
+{
+"n": "Dumbbell Lateral Raise",
+"u": "https://www.youtube.com/watch?v=KmBqjrI5KWs",
+"s": "4",
+"r": "10",
+"note": "Last two rounds: 1 slow rep + 4 fast reps"
+},
+{
+"n": "Dumbbell incline press",
+"u": "https://www.youtube.com/watch?v=9c99PZv8Z1o",
+"s": "4",
+"r": "10",
+"note": "Last two rounds drop set (two weights)"
+},
+{
+"n": "Flat Dumbbell",
+"u": "https://www.youtube.com/shorts/MRRNcqdKs0A",
+"s": "4",
+"r": "10",
+"note": "With a twist at the end of the movement"
+},
+{
+"n": "Seated machine press",
+"u": "https://www.youtube.com/watch?v=sXV9ZvbBHrY",
+"s": "3",
+"r": "12",
+"note": "Full down-and-up range"
+},
+{
+"n": "Rope Pushdown",
+"u": "https://www.youtube.com/watch?v=-xa-6cQaZKY",
+"s": "3",
+"r": "12",
+"note": "Full range, let the rope drop forward"
+},
+{
+"n": "Chest fly",
+"u": "https://www.youtube.com/watch?v=GdBoElZLIAs",
+"s": "3",
+"r": "12",
+"note": "Superset with Tricep Dip"
+},
+{
+"n": "Tricep Dip",
+"u": "https://www.youtube.com/shorts/8CvOC9Db3Yw",
+"s": "3",
+"r": "12"
+},
+{
+"n": "Traps shrugs",
+"u": "https://www.youtube.com/watch?v=EngYzekM17A",
+"s": "4",
+"r": "10"
+}
+]
+},
+{
+"name": "Pull",
+"ex": [
+{
+"n": "Cable Hammer curl",
+"u": "https://www.youtube.com/watch?v=THR-X3XCBbI",
+"s": "3",
+"r": "15",
+"note": "Calibrate to chest level"
+},
+{
+"n": "Wide grip pulldown",
+"u": "https://www.youtube.com/watch?v=L9F9aLeklA0",
+"s": "4",
+"r": "10",
+"note": "Hands halfway between full reach and mid-point"
+},
+{
+"n": "Close seated row",
+"u": "https://www.youtube.com/watch?v=ROz8fl3kqPc",
+"s": "3",
+"r": "10",
+"note": "Start medium-heavy; last two rounds drop set"
+},
+{
+"n": "Ez cable curl",
+"u": "https://www.youtube.com/watch?v=-Wr0mYumulk",
+"s": "4",
+"r": "10",
+"note": "Shoulder level, full down-up range"
+},
+{
+"n": "Machine seated curl",
+"u": "https://www.youtube.com/watch?v=b6WUHE60-fM",
+"s": "3",
+"r": "10",
+"note": "Last round drop set (3 weights)"
+},
+{
+"n": "Reverse machine flyes",
+"u": "https://www.youtube.com/watch?v=HlbfkhnI0Es",
+"s": "3",
+"r": "10",
+"note": "Superset with Shrug"
+},
+{
+"n": "Smith Machine Shrug",
+"u": "https://www.youtube.com/watch?v=dtBptPUbL-E",
+"s": "3",
+"r": "10"
+}
+]
+},
+{
+"name": "Lower Part (Legs)",
+"ex": [
+{
+"n": "Leg extension",
+"u": "https://www.youtube.com/watch?v=FQGoVp9s7S4",
+"s": "3",
+"r": "15",
+"note": "Full range of motion"
+},
+{
+"n": "Laying hamstring curl",
+"u": "https://www.youtube.com/watch?v=fOazcovdALk",
+"s": "3",
+"r": "15",
+"note": "Full range of motion"
+},
+{
+"n": "Squat smith machine",
+"u": "https://www.youtube.com/watch?v=HRnpdv6W-yI",
+"s": "4",
+"r": "10",
+"note": "Last two rounds drop set"
+},
+{
+"n": "Leg Press",
+"u": "https://www.youtube.com/watch?v=yZmx_Ac3880",
+"s": "3",
+"r": "20",
+"note": "Half range, bottom to mid-point"
+},
+{
+"n": "Lunges",
+"u": "https://www.youtube.com/watch?v=CwS1cQy4I4E",
+"s": "2",
+"r": "—",
+"note": "Don't stop until you feel it, then return"
+}
+]
+},
+{
+"name": "Upper Part (Mixed)",
+"ex": [
+{
+"n": "Push Up",
+"u": "https://www.youtube.com/shorts/tofbxCaoPZA",
+"s": "4",
+"r": "—",
+"note": "If tired, drop to knees and finish"
+},
+{
+"n": "Smith machine RDL",
+"u": "https://www.youtube.com/watch?v=cII0H9u3mEE",
+"s": "4",
+"r": "10",
+"note": "Squeeze the muscle at the end of the movement"
+},
+{
+"n": "Smith Machine Military press",
+"u": "https://www.youtube.com/watch?v=JH0vLIPc0TU",
+"s": "4",
+"r": "10",
+"note": "Machine or barbell"
+},
+{
+"n": "Barbell curl",
+"u": "https://www.youtube.com/watch?v=B4W3A7uKeio",
+"s": "4",
+"r": "10",
+"note": "Shoulder level"
+},
+{
+"n": "Single Arm X triceps",
+"u": "https://www.youtube.com/shorts/HCc3kDzTyTQ",
+"s": "4",
+"r": "10",
+"note": "Quick, full range of motion"
+}
+]
+},
+{
+"name": "Cardio + Core",
+"ex": []
+},
+{
+"name": "Rest",
+"ex": []
+},
+{
+"name": "Core",
+"ex": [
+{
+"n": "Full crunch machine",
+"u": "https://www.youtube.com/watch?v=V7p_DmkYLZw",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Leg Raise Machine",
+"u": "https://www.youtube.com/watch?v=2Kw3-XsfgPM",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Side Crunches",
+"u": "https://www.youtube.com/watch?v=rkYulzvBHJk",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Bent Knee crunch",
+"u": "https://www.youtube.com/watch?v=HSJp1UT136k",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Plank",
+"u": "https://youtu.be/oyVQQxOHP8s",
+"s": "3",
+"r": "—"
+}
+],
+"x": 1
+},
+{
+"name": "Calves",
+"ex": [
+{
+"n": "Standing calves",
+"u": "https://www.youtube.com/shorts/xZnYgbD2Ypw",
+"s": "6",
+"r": "10"
+},
+{
+"n": "Seated calves",
+"u": "https://youtu.be/JxM9Kg7q3j4",
+"s": "6",
+"r": "10"
+},
+{
+"n": "3 exercises",
+"u": "https://youtu.be/wVitvBI6mTU",
+"s": "3",
+"r": "8"
+}
+],
+"x": 1
+}
+]
+},
+{
+"id": "sixday-c",
+"title": "6-Day Split — Version C (Weakness Points)",
+"sub": "Chest+Calves / Back+Core / Legs+Calves / Shoulders+Shrugs / Arms+Forearms / Cardio+Core / Rest",
+"schedule": [
+"Chest + Calves",
+"Back + Core",
+"Legs + Calves",
+"Shoulders + Shrugs",
+"Arms + Forearms",
+"Cardio + Core",
+"Rest"
+],
+"days": [
+{
+"name": "Chest + Calves",
+"ex": [
+{
+"n": "Chest",
+"u": "https://www.instagram.com/p/CH_DXhAhVZ6/",
+"note": "One video covering the full chest session"
+},
+{
+"n": "Calves"
+}
+]
+},
+{
+"name": "Back + Core",
+"ex": [
+{
+"n": "Deadlift",
+"u": "https://www.youtube.com/watch?v=RyJbvWAh6ec",
+"s": "5",
+"r": "10",
+"note": "Weight isn't the priority; focus on execution and slow descent"
+},
+{
+"n": "Reverse Grip Bent Over Rows",
+"u": "https://www.youtube.com/watch?v=3gdGSSgDby8",
+"s": "3",
+"r": "12",
+"note": "Same: weight isn't the priority, focus on execution, slow descent"
+},
+{
+"n": "Bent Over Two Dumbbell Row",
+"u": "https://www.youtube.com/watch?v=dcny5N6fc-g",
+"s": "3",
+"r": "12",
+"note": "Fast movement"
+},
+{
+"n": "Elevated Cable Rows",
+"u": "https://www.youtube.com/watch?v=rEX2WT89u34",
+"s": "3",
+"r": "15"
+},
+{
+"n": "Wide-Grip Pulldown Behind The Neck",
+"u": "https://www.youtube.com/watch?v=prmYGzw1Tds",
+"s": "4",
+"r": "12"
+},
+{
+"n": "Core"
+}
+]
+},
+{
+"name": "Legs + Calves",
+"ex": [
+{
+"n": "Legs",
+"u": "https://www.instagram.com/reel/ClBQikBgpba/",
+"note": "One video covering the full leg session"
+},
+{
+"n": "Calves"
+}
+]
+},
+{
+"name": "Shoulders + Shrugs",
+"ex": [
+{
+"n": "Butterfly back",
+"u": "https://www.instagram.com/p/BY80n1YnufZ/",
+"s": "4",
+"r": "10",
+"note": "Rear delt fly"
+},
+{
+"n": "Front raise",
+"u": "https://www.instagram.com/p/BBk6SBal3I8/",
+"s": "4",
+"r": "10",
+"note": "4 full-range pump reps + slow descent, alternate; ~10-12 total reps"
+},
+{
+"n": "Side raise",
+"u": "https://www.instagram.com/p/_HK4Fal3Bt/",
+"s": "4",
+"r": "12 (6/side)",
+"note": "Seated, focus front-raise technique"
+},
+{
+"n": "Front Bar",
+"u": "https://www.instagram.com/p/7YIvr_l3F2/",
+"s": "3",
+"r": "10",
+"note": "Watch grip and execution carefully"
+},
+{
+"n": "Cable",
+"u": "https://www.instagram.com/p/BG-kiZTF3Nt/",
+"s": "3",
+"r": "10",
+"note": "Seated is better than standing; keep back still"
+},
+{
+"n": "Shrug",
+"u": "https://www.youtube.com/watch?v=cJRVVxmytaM&t=32s",
+"s": "4",
+"r": "10"
+}
+]
+},
+{
+"name": "Arms + Forearms",
+"ex": [
+{
+"n": "Seated Alternating Dumbbell Curl",
+"u": "https://www.youtube.com/watch?v=eZAvPxEB5Dw",
+"s": "4",
+"r": "10",
+"note": "Last round drop set (two weights)"
+},
+{
+"n": "Barbell Curl",
+"u": "https://www.youtube.com/watch?v=dDI8ClxRS04",
+"s": "4",
+"r": "21",
+"note": "21s method: 7 bottom-half + 7 top-half + 7 full reps"
+},
+{
+"n": "Preacher Curl",
+"u": "https://www.youtube.com/watch?v=1-xvtHS9PsU",
+"s": "3",
+"r": "10",
+"note": "Focus on execution and resist the weight"
+},
+{
+"n": "Isolation Curl",
+"u": "https://www.youtube.com/watch?v=px10m5PXyNo",
+"s": "3",
+"r": "10",
+"note": "Every round drop set (two weights)"
+},
+{
+"n": "Overhead Cable Tricep Extension",
+"u": "https://www.youtube.com/watch?v=ns-RGsbzqok",
+"s": "4",
+"r": "10",
+"note": "First 10 reps full range, second 10 reps short range"
+},
+{
+"n": "EZ Bar Skull Crushers",
+"u": "https://www.youtube.com/watch?v=D47mYdoKllE",
+"s": "4",
+"r": "10",
+"note": "Weight isn't the point; focus on execution, resist the descent"
+},
+{
+"n": "Smith Machine Triceps",
+"u": "https://www.youtube.com/shorts/McMG9V_L4Hg",
+"s": "3",
+"r": "12",
+"note": "Moderate steady weight"
+},
+{
+"n": "Tricep Dip",
+"u": "https://www.youtube.com/shorts/8CvOC9Db3Yw",
+"s": "3",
+"r": "10",
+"note": "Every round drop set (two weights)"
+},
+{
+"n": "Finger curls",
+"u": "https://www.youtube.com/watch?v=mp61xNRZcrk",
+"s": "4",
+"r": "10",
+"note": "Last two rounds drop set, each exercise"
+},
+{
+"n": "Reverse cable",
+"u": "https://www.youtube.com/watch?v=HwB-DevuJjU",
+"s": "4",
+"r": "10",
+"note": "Last two rounds drop set, each exercise"
+}
+]
+},
+{
+"name": "Core (Reference)",
+"ex": [
+{
+"n": "Full crunch machine",
+"u": "https://www.youtube.com/watch?v=V7p_DmkYLZw",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Leg Raise Machine",
+"u": "https://www.youtube.com/watch?v=2Kw3-XsfgPM",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Side Crunches",
+"u": "https://www.youtube.com/watch?v=rkYulzvBHJk",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Bent Knee crunch",
+"u": "https://www.youtube.com/watch?v=HSJp1UT136k",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Plank",
+"u": "https://youtu.be/oyVQQxOHP8s",
+"s": "3",
+"r": "—"
+}
+],
+"x": 1
+},
+{
+"name": "Calves (Reference)",
+"ex": [
+{
+"n": "Standing calves",
+"u": "https://www.youtube.com/shorts/xZnYgbD2Ypw",
+"s": "6",
+"r": "10"
+},
+{
+"n": "Seated calves",
+"u": "https://youtu.be/JxM9Kg7q3j4",
+"s": "6",
+"r": "10"
+},
+{
+"n": "3 exercises",
+"u": "https://youtu.be/wVitvBI6mTU",
+"s": "3",
+"r": "8"
+}
+],
+"x": 1
+},
+{
+"name": "Rest",
+"ex": []
+}
+]
+},
+{
+"id": "ramadan2",
+"title": "Push / Pull — Ramadan 2",
+"sub": "Push / Pull+Stairmaster / Rest / Legs+Core / Arms+Stairmaster / Cardio / Repeat",
+"schedule": [
+"Push",
+"Pull + Stairmaster",
+"Rest",
+"Legs + Core",
+"Arms + Stairmaster",
+"Cardio",
+"Repeat"
+],
+"days": [
+{
+"name": "Push",
+"ex": [
+{
+"n": "Barbell smith incline chest",
+"u": "https://www.youtube.com/watch?v=Xu_a5i7qoFk",
+"s": "4",
+"r": "10",
+"note": "Focus on execution"
+},
+{
+"n": "Chest barbell smith",
+"u": "https://www.youtube.com/watch?v=W5fbQYrA2l8",
+"s": "3",
+"r": "10",
+"note": "Narrow grip"
+},
+{
+"n": "Chest fly",
+"u": "https://www.youtube.com/watch?v=GdBoElZLIAs",
+"s": "3",
+"r": "10",
+"note": "Focus on lower-mid chest"
+},
+{
+"n": "Seated machine press",
+"u": "https://www.youtube.com/watch?v=sXV9ZvbBHrY",
+"s": "4",
+"r": "10",
+"note": "Full down-and-up range"
+},
+{
+"n": "Dumbbell Lateral Raise",
+"u": "https://www.youtube.com/watch?v=KmBqjrI5KWs",
+"s": "3",
+"r": "10",
+"note": "Raise to shoulder level"
+},
+{
+"n": "Rope Pushdown",
+"u": "https://www.youtube.com/watch?v=-xa-6cQaZKY",
+"s": "3",
+"r": "12",
+"note": "Full range, let the rope drop forward"
+},
+{
+"n": "Tricep Dip",
+"u": "https://www.youtube.com/shorts/8CvOC9Db3Yw",
+"s": "3",
+"r": "10",
+"note": "Full range of motion"
+}
+]
+},
+{
+"name": "Pull",
+"ex": [
+{
+"n": "Reverse medium grip pulldown",
+"u": "https://www.youtube.com/watch?v=u30BWEypHew",
+"s": "4",
+"r": "10",
+"note": "Pull to 3/4 shoulder level"
+},
+{
+"n": "Seated Row Machine",
+"u": "https://www.youtube.com/watch?v=6OLTHSNEZLw",
+"s": "3",
+"r": "10",
+"note": "Controlled, full movement"
+},
+{
+"n": "Close seated row",
+"u": "https://www.youtube.com/watch?v=ROz8fl3kqPc",
+"s": "3",
+"r": "10",
+"note": "Narrow, move your back, don't lock it"
+},
+{
+"n": "Barbell curl",
+"u": "https://www.youtube.com/watch?v=B4W3A7uKeio",
+"s": "4",
+"r": "10",
+"note": "Shoulder level"
+},
+{
+"n": "Cable Hammer curl",
+"u": "https://www.youtube.com/watch?v=THR-X3XCBbI",
+"s": "3",
+"r": "12",
+"note": "Chest level"
+},
+{
+"n": "Reverse machine flyes",
+"u": "https://www.youtube.com/watch?v=HlbfkhnI0Es",
+"s": "4",
+"r": "10",
+"note": "Pulley on setting 3"
+},
+{
+"n": "Stairmaster",
+"r": "15 min"
+}
+]
+},
+{
+"name": "Legs + Core",
+"ex": [
+{
+"n": "Leg extension",
+"u": "https://www.youtube.com/watch?v=FQGoVp9s7S4",
+"s": "3",
+"r": "15",
+"note": "Full range of motion"
+},
+{
+"n": "Laying hamstring curl",
+"u": "https://www.youtube.com/watch?v=fOazcovdALk",
+"s": "3",
+"r": "15",
+"note": "Full range of motion"
+},
+{
+"n": "Squat smith machine",
+"u": "https://www.youtube.com/watch?v=HRnpdv6W-yI",
+"s": "4",
+"r": "10",
+"note": "Last two rounds drop set"
+},
+{
+"n": "Leg Press",
+"u": "https://www.youtube.com/watch?v=yZmx_Ac3880",
+"s": "3",
+"r": "10",
+"note": "Half range, bottom to mid-point"
+},
+{
+"n": "Lunges",
+"u": "https://www.youtube.com/watch?v=CwS1cQy4I4E",
+"s": "2",
+"r": "20",
+"note": "Don't stop until you feel it, then return"
+},
+{
+"n": "Calves — standing",
+"s": "6",
+"r": "—"
+},
+{
+"n": "Core (incl. 3-set plank)",
+"s": "4",
+"r": "10"
+}
+]
+},
+{
+"name": "Arms",
+"ex": [
+{
+"n": "Straight Cable",
+"u": "https://www.youtube.com/watch?v=RdvgN9597Ck",
+"s": "4",
+"r": "10",
+"note": "Superset with the exercise below"
+},
+{
+"n": "Straight cable triceps",
+"u": "https://www.youtube.com/watch?v=kJfjVOy7Zx8",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Rope Pushdown",
+"u": "https://www.youtube.com/watch?v=-xa-6cQaZKY",
+"s": "4",
+"r": "10",
+"note": "Superset with the exercise below"
+},
+{
+"n": "Cable Hammer curl",
+"u": "https://www.youtube.com/watch?v=THR-X3XCBbI",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Ez cable curl",
+"u": "https://www.youtube.com/watch?v=-Wr0mYumulk",
+"s": "4",
+"r": "10",
+"note": "Superset with the exercise below"
+},
+{
+"n": "Triceps reverse pull down",
+"u": "https://www.youtube.com/watch?v=uJb_zHgVMZo",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Stairmaster",
+"r": "15 min"
+}
+]
+},
+{
+"name": "Rest",
+"ex": []
+},
+{
+"name": "Cardio",
+"ex": [],
+"x": 1
+},
+{
+"name": "Repeat Cycle",
+"ex": []
+},
+{
+"name": "Core",
+"ex": [
+{
+"n": "Full crunch machine",
+"u": "https://www.youtube.com/watch?v=V7p_DmkYLZw",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Leg Raise Machine",
+"u": "https://www.youtube.com/watch?v=2Kw3-XsfgPM",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Side Crunches",
+"u": "https://www.youtube.com/watch?v=rkYulzvBHJk",
+"s": "3",
+"r": "10"
+},
+{
+"n": "Bent Knee crunch",
+"u": "https://www.youtube.com/watch?v=HSJp1UT136k",
+"s": "3",
+"r": "10"
+}
+],
+"x": 1
+},
+{
+"name": "Calves",
+"ex": [
+{
+"n": "Standing calves",
+"u": "https://www.youtube.com/shorts/xZnYgbD2Ypw",
+"s": "6",
+"r": "10"
+},
+{
+"n": "Seated calves",
+"u": "https://youtu.be/JxM9Kg7q3j4",
+"s": "6",
+"r": "10"
+},
+{
+"n": "3 exercises",
+"u": "https://youtu.be/wVitvBI6mTU",
+"s": "3",
+"r": "8"
+}
+],
+"x": 1
+}
+]
+},
+{
+"id": "hiit",
+"title": "Weights + HIIT Split",
+"sub": "Weights+Stairmaster / HIIT+Abs+5k steps / Weights+Walk / HIIT+Abs+5k steps / Weights only / Cardio 60m+Abs / Full Rest",
+"schedule": [
+"Weights + Stairmaster 20 min",
+"Cardio HIIT + Abs + 5,000 steps",
+"Weights + Walk 20 min",
+"Cardio HIIT + Abs + 5,000 steps",
+"Weights only",
+"Cardio 60 min + Abs",
+"Full Rest"
+],
+"days": [
+{
+"name": "Day 1 — Weights + Stairmaster",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://youtu.be/GdBoElZLIAs",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 2",
+"u": "https://youtu.be/ROz8fl3kqPc",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 3",
+"u": "https://youtu.be/_PyKKeF8TjI",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 4",
+"u": "https://youtu.be/HlbfkhnI0Es",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 5",
+"u": "https://youtu.be/sFMQLIE7FTw",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 6",
+"u": "https://youtu.be/uJb_zHgVMZo",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Stairmaster",
+"r": "20 min"
+}
+]
+},
+{
+"name": "Day 3 — Weights + Walk",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://youtu.be/sXV9ZvbBHrY",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 2",
+"u": "https://youtu.be/u30BWEypHew",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 3",
+"u": "https://youtu.be/FQGoVp9s7S4",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 4",
+"u": "https://youtu.be/ts6GnEE-QU4",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 5",
+"u": "https://youtu.be/X3bcElIAdXo",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Exercise 6",
+"u": "https://youtu.be/wjRqJvfU_y8",
+"s": "4",
+"r": "10"
+},
+{
+"n": "Walk",
+"r": "20 min"
+}
+]
+},
+{
+"name": "Day 5 — Weights Only",
+"ex": [
+{
+"n": "Exercise 1",
+"u": "https://youtu.be/JHdeAay0DC4",
+"s": "4 or 3",
+"r": "10 or 12",
+"note": "First exercises 4x10, remaining exercises 3x12 (as split isn't specified exactly in the original note)"
+},
+{
+"n": "Exercise 2",
+"u": "https://youtu.be/9c99PZv8Z1o",
+"s": "4 or 3",
+"r": "10 or 12"
+},
+{
+"n": "Exercise 3",
+"u": "https://youtu.be/5uiM3sHvf4Q",
+"s": "4 or 3",
+"r": "10 or 12"
+},
+{
+"n": "Exercise 4",
+"u": "https://youtu.be/6OLTHSNEZLw",
+"s": "4 or 3",
+"r": "10 or 12"
+},
+{
+"n": "Exercise 5",
+"u": "https://youtu.be/FPisxiBZXy4",
+"s": "4 or 3",
+"r": "10 or 12"
+},
+{
+"n": "Exercise 6",
+"u": "https://youtu.be/olIyJrEllj0",
+"s": "4 or 3",
+"r": "10 or 12"
+},
+{
+"n": "Exercise 7",
+"u": "https://youtu.be/07NjjieDXrs",
+"s": "4 or 3",
+"r": "10 or 12"
+},
+{
+"n": "Exercise 8",
+"u": "https://youtu.be/Nzeg5FMMBqU",
+"s": "4 or 3",
+"r": "10 or 12"
+},
+{
+"n": "Exercise 9",
+"u": "https://youtu.be/sv1n3jDXl2Y",
+"s": "4 or 3",
+"r": "10 or 12"
+},
+{
+"n": "Exercise 10",
+"u": "https://youtu.be/w-vGQ8STUNI",
+"s": "4 or 3",
+"r": "10 or 12"
+}
+]
+},
+{
+"name": "Abs",
+"ex": [
+{
+"n": "Abs circuit",
+"u": "https://youtube.com/shorts/gU5wEZVSwWs",
+"s": "4",
+"r": "12",
+"note": "Rest 20 sec between rounds; add weight"
+}
+],
+"x": 1
+},
+{
+"name": "HIIT Protocol",
+"ex": [
+{
+"n": "Warm-up",
+"r": "5 min"
+},
+{
+"n": "Round (x4)",
+"s": "4",
+"r": "—",
+"note": "30 sec sprint at max speed you can do + 60 sec easy pace, no effort"
+}
+],
+"x": 1
+},
+{
+"name": "Day 2 / 4 — Cardio HIIT + Abs",
+"ex": []
+},
+{
+"name": "Day 6 — Cardio 60 min + Abs",
+"ex": []
+},
+{
+"name": "Day 7 — Full Rest",
+"ex": []
+}
+]
+}
+]
+}
